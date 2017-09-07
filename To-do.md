@@ -1,1 +1,2 @@
 * Validation rule
+* Add tests
